@@ -2,7 +2,7 @@
   "$schema": "https://bravofiveniner.com/schema/mods.v1.json",
   "author": "BravoFiveNine",
   "authorWorkshopSearch": "https://reforger.armaplatform.com/workshop?search=BravoFiveNine",
-  "generatedAt": "2026-12-20T13:53:43.124Z",
+  "generatedAt": "2026-12-21T17:21:35.225Z",
   "generatedBy": "scripts/sync-workshop.mjs",
   "imagesRehosted": true,
   "categories": [
@@ -52,7 +52,7 @@
       "audio": 2,
       "gameplay": 2
     },
-    "totalDownloads": 2211336
+    "totalDownloads": 2213754
   },
   "mods": [
     {
@@ -69,7 +69,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "1.30 MB",
       "sizeBytes": 1363149,
-      "downloads": 297964,
+      "downloads": 297994,
       "created": "2025-04-20",
       "updated": "2026-07-30",
       "license": {
@@ -132,7 +132,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "90.75 MB",
       "sizeBytes": 95158272,
-      "downloads": 212471,
+      "downloads": 212938,
       "created": "2025-10-31",
       "updated": "2026-08-28",
       "license": {
@@ -260,7 +260,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "133.28 MB",
       "sizeBytes": 139754209,
-      "downloads": 195376,
+      "downloads": 195424,
       "created": "2025-06-07",
       "updated": "2026-08-12",
       "license": {
@@ -406,7 +406,7 @@
       "gameVersion": "1.9.0.37",
       "sizeLabel": "34.08 MB",
       "sizeBytes": 35735470,
-      "downloads": 185739,
+      "downloads": 186174,
       "created": "2025-05-07",
       "updated": "2026-11-15",
       "license": {
@@ -511,7 +511,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "10.14 MB",
       "sizeBytes": 10632561,
-      "downloads": 184980,
+      "downloads": 185464,
       "created": "2026-04-08",
       "updated": "2026-08-27",
       "license": {
@@ -578,7 +578,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "7.91 MB",
       "sizeBytes": 8294236,
-      "downloads": 177477,
+      "downloads": 178031,
       "created": "2025-11-16",
       "updated": "2026-08-28",
       "license": {
@@ -628,118 +628,6 @@
       "detailSynced": true
     },
     {
-      "id": "64D81B5099CCA662",
-      "name": "Armaconflict.com - SCAR",
-      "slug": "64D81B5099CCA662-Armaconflict.com-SCAR",
-      "workshopUrl": "https://reforger.armaplatform.com/workshop/64D81B5099CCA662-Armaconflict.com-SCAR",
-      "author": "BravoFiveNine",
-      "category": "rifles",
-      "categoryLabel": "Battle rifles & carbines",
-      "featured": null,
-      "rating": 67,
-      "version": "0.0.52",
-      "gameVersion": "1.6.0.95",
-      "sizeLabel": "123.83 MB",
-      "sizeBytes": 129845166,
-      "downloads": 157976,
-      "created": "2025-03-17",
-      "updated": "2025-12-20",
-      "license": {
-        "name": "Arma Public License No Derivatives (APL-ND)",
-        "short": "APL-ND"
-      },
-      "summary": "FN SCAR17 and FNSCAR17 EGLM, FN SCAR16 and FNSCAR16 EGLM, FNSCAR20 with custom animations.\nBuilt for Arma Conflict Insurgency",
-      "description": "✅ You have my permission to:\nMake sound changes.\nMake weapon config changes.\n🟢 Weapons\nFNSCAR-MK17_MOD_0_Name\nFNSCAR-MK17_MOD_0_CQC_Name\nFNSCAR-MK17_MOD_0_EGLM_Name\nFNSCAR-MK16_MOD_0_Name\nFNSCAR-MK16_CQC_0_Name\nFNSCAR-MK16_MOD_0_EGLM_Name\nFNSCAR-MK20_MOD_0_SSR_Name\n🟣 Magazines\nAR-Magazine_FNSCAR17_AP_Name\nAR-Magazine_FNSCAR17_M80_Name\n🔵 Barrels\nFNSCAR-BARREL_13_Name\nFNSCAR-BARREL_16_Name\nFNSCAR_BARREL_20_NAME\n🔥 Muzzle Devices / Flash Hiders / Suppressors\nFNSCAR-FLASHSUPPRESSOR_Name\nFNSCAR-MK20_FLASHSUPPRESSOR_Name\n🟠 Stocks\nFNSCAR-MK17_STOCK_NAME\nFNSCAR-MK20_STOCK_NAME\n🟡 Upper Receivers\nFNSCAR-MK17_UPPER_RECIEVER\nFNSCAR-MK20_UPPER_RECIEVER_NAME\n🟤 Sights / Iron Sights / Front Sights\nFNSCAR-MK17_IRONSIGHT_NAME\nFNSCAR-MK17_FRONTSIGHT_NAME\n⚫ Rail Covers\nFNSCAR-RAILCOVER_3RIB_NAME\nFNSCAR-RAILCOVER_6RIB\n📌 Underbarrel Grenade Launcher\nUGL-FN40GL_Name\n✅ Sources\nFNSCAR Model:\nHowel Ganuchaud → https://www.cgtrader.com/designers/defcon44\nhttps://www.cgtrader.com/3d-models/military/gun/fn-scar-l-eglm\nFNSCAR20 Parts:\nModel: https://www.cgtrader.com/designers/mr-macbeth\nRexture done by ŁDMØØŞËĶĨÇĶ🫎\nRail Cover Models:\nTurbojet 3d → https://www.cgtrader.com/designers/turbojet-3d\nGrippod Model:\nBravoFiveNiner\nLeaf Sight:\nModel by Bulletcraft: https://www.cgtrader.com/designers/bulletcraft\nFNSCAR SC Upper and Stock Model by Tran Tien ****:\nhttps://www.artstation.com/marketplace/p/BLpOm/cad-fn-scar-sc",
-      "tags": [
-        "16",
-        "17",
-        "EGLM",
-        "FN",
-        "FN40",
-        "FNSCAR",
-        "MK17",
-        "SC",
-        "SCAR",
-        "SCAR16",
-        "SCAR17",
-        "SCAR20",
-        "WEAPONS"
-      ],
-      "dependencies": [
-        "Attachment Framework",
-        "B59 - BravoEFX",
-        "B59 - SoundFX",
-        "Attachment Framework-Core"
-      ],
-      "images": [
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/9d33/29cd25d13886382fedf4c2636886a8ca21dd3f9231e7141f08391368dc0c/153489.jpg",
-          "hash": "c76229005f57",
-          "local": "/mods/64D81B5099CCA662/00-c76229005f57.webp",
-          "thumb": "/mods/64D81B5099CCA662/00-c76229005f57-640.webp",
-          "width": 1600,
-          "height": 862
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/e704/a4fcdc3f8db2c6de4cf90f45ee3f23390290c39067dcd2aaf7c153e05d7d/70160.jpg",
-          "hash": "ede718a0f9b2",
-          "local": "/mods/64D81B5099CCA662/01-ede718a0f9b2.webp",
-          "thumb": "/mods/64D81B5099CCA662/01-ede718a0f9b2-640.webp",
-          "width": 1152,
-          "height": 648
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/7c98/608c9e0349e7262774eaeb5411f76c9ac9e2a8932756a5ec73fffc725b04/12033.jpg",
-          "hash": "dfe421e3d472",
-          "local": "/mods/64D81B5099CCA662/02-dfe421e3d472.webp",
-          "thumb": "/mods/64D81B5099CCA662/02-dfe421e3d472-640.webp",
-          "width": 388,
-          "height": 218
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/2fca/e1463788e08a4f3d67e884eb9a6d8c182c4485d3ea22b41151dbc39d1435/23858.jpg",
-          "hash": "847dab5471ff",
-          "local": "/mods/64D81B5099CCA662/03-847dab5471ff.webp",
-          "thumb": "/mods/64D81B5099CCA662/03-847dab5471ff-640.webp",
-          "width": 576,
-          "height": 324
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/b8ca/60e91041c3b6ec7cff31ec1a59f4a1ddc149a1a6463feede790f50befca8/8120.jpg",
-          "hash": "4126d5198430",
-          "local": "/mods/64D81B5099CCA662/04-4126d5198430.webp",
-          "thumb": "/mods/64D81B5099CCA662/04-4126d5198430-640.webp",
-          "width": 288,
-          "height": 162
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/b02c/71b2c9a42a339cb939b98aedb6799be7bc28183df5ebc7a38148b54e8ff0/135148.jpg",
-          "hash": "ef4bf77b8ccf",
-          "local": "/mods/64D81B5099CCA662/05-ef4bf77b8ccf.webp",
-          "thumb": "/mods/64D81B5099CCA662/05-ef4bf77b8ccf-640.webp",
-          "width": 1600,
-          "height": 864
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/486d/8980e5dc91b1010a352b0a994bf9c1dcac7ba27f3995c085e05627b34593/92274.jpg",
-          "hash": "d6883488c0a1",
-          "local": "/mods/64D81B5099CCA662/06-d6883488c0a1.webp",
-          "thumb": "/mods/64D81B5099CCA662/06-d6883488c0a1-640.webp",
-          "width": 1480,
-          "height": 832
-        },
-        {
-          "source": "https://ar-gcp-cdn.bistudio.com/image/e29f/a917d28fc54609cb729e0b99d7fefd233b3ffc9c43ae805f973161159ce1/34232.jpg",
-          "hash": "7112ec8f0a46",
-          "local": "/mods/64D81B5099CCA662/07-7112ec8f0a46.webp",
-          "thumb": "/mods/64D81B5099CCA662/07-7112ec8f0a46-640.webp",
-          "width": 776,
-          "height": 436
-        }
-      ],
-      "detailSynced": true
-    },
-    {
       "id": "64515006D4EC4776",
       "name": "B59 - Mp5",
       "slug": "64515006D4EC4776-B59-Mp5",
@@ -753,7 +641,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "81.53 MB",
       "sizeBytes": 85490401,
-      "downloads": 157968,
+      "downloads": 158094,
       "created": "2025-01-18",
       "updated": "2026-08-23",
       "license": {
@@ -883,6 +771,118 @@
       "detailSynced": true
     },
     {
+      "id": "64D81B5099CCA662",
+      "name": "Armaconflict.com - SCAR",
+      "slug": "64D81B5099CCA662-Armaconflict.com-SCAR",
+      "workshopUrl": "https://reforger.armaplatform.com/workshop/64D81B5099CCA662-Armaconflict.com-SCAR",
+      "author": "BravoFiveNine",
+      "category": "rifles",
+      "categoryLabel": "Battle rifles & carbines",
+      "featured": null,
+      "rating": 67,
+      "version": "0.0.52",
+      "gameVersion": "1.6.0.95",
+      "sizeLabel": "123.83 MB",
+      "sizeBytes": 129845166,
+      "downloads": 157982,
+      "created": "2025-03-17",
+      "updated": "2025-12-20",
+      "license": {
+        "name": "Arma Public License No Derivatives (APL-ND)",
+        "short": "APL-ND"
+      },
+      "summary": "FN SCAR17 and FNSCAR17 EGLM, FN SCAR16 and FNSCAR16 EGLM, FNSCAR20 with custom animations.\nBuilt for Arma Conflict Insurgency",
+      "description": "✅ You have my permission to:\nMake sound changes.\nMake weapon config changes.\n🟢 Weapons\nFNSCAR-MK17_MOD_0_Name\nFNSCAR-MK17_MOD_0_CQC_Name\nFNSCAR-MK17_MOD_0_EGLM_Name\nFNSCAR-MK16_MOD_0_Name\nFNSCAR-MK16_CQC_0_Name\nFNSCAR-MK16_MOD_0_EGLM_Name\nFNSCAR-MK20_MOD_0_SSR_Name\n🟣 Magazines\nAR-Magazine_FNSCAR17_AP_Name\nAR-Magazine_FNSCAR17_M80_Name\n🔵 Barrels\nFNSCAR-BARREL_13_Name\nFNSCAR-BARREL_16_Name\nFNSCAR_BARREL_20_NAME\n🔥 Muzzle Devices / Flash Hiders / Suppressors\nFNSCAR-FLASHSUPPRESSOR_Name\nFNSCAR-MK20_FLASHSUPPRESSOR_Name\n🟠 Stocks\nFNSCAR-MK17_STOCK_NAME\nFNSCAR-MK20_STOCK_NAME\n🟡 Upper Receivers\nFNSCAR-MK17_UPPER_RECIEVER\nFNSCAR-MK20_UPPER_RECIEVER_NAME\n🟤 Sights / Iron Sights / Front Sights\nFNSCAR-MK17_IRONSIGHT_NAME\nFNSCAR-MK17_FRONTSIGHT_NAME\n⚫ Rail Covers\nFNSCAR-RAILCOVER_3RIB_NAME\nFNSCAR-RAILCOVER_6RIB\n📌 Underbarrel Grenade Launcher\nUGL-FN40GL_Name\n✅ Sources\nFNSCAR Model:\nHowel Ganuchaud → https://www.cgtrader.com/designers/defcon44\nhttps://www.cgtrader.com/3d-models/military/gun/fn-scar-l-eglm\nFNSCAR20 Parts:\nModel: https://www.cgtrader.com/designers/mr-macbeth\nRexture done by ŁDMØØŞËĶĨÇĶ🫎\nRail Cover Models:\nTurbojet 3d → https://www.cgtrader.com/designers/turbojet-3d\nGrippod Model:\nBravoFiveNiner\nLeaf Sight:\nModel by Bulletcraft: https://www.cgtrader.com/designers/bulletcraft\nFNSCAR SC Upper and Stock Model by Tran Tien ****:\nhttps://www.artstation.com/marketplace/p/BLpOm/cad-fn-scar-sc",
+      "tags": [
+        "16",
+        "17",
+        "EGLM",
+        "FN",
+        "FN40",
+        "FNSCAR",
+        "MK17",
+        "SC",
+        "SCAR",
+        "SCAR16",
+        "SCAR17",
+        "SCAR20",
+        "WEAPONS"
+      ],
+      "dependencies": [
+        "Attachment Framework",
+        "B59 - BravoEFX",
+        "B59 - SoundFX",
+        "Attachment Framework-Core"
+      ],
+      "images": [
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/9d33/29cd25d13886382fedf4c2636886a8ca21dd3f9231e7141f08391368dc0c/153489.jpg",
+          "hash": "c76229005f57",
+          "local": "/mods/64D81B5099CCA662/00-c76229005f57.webp",
+          "thumb": "/mods/64D81B5099CCA662/00-c76229005f57-640.webp",
+          "width": 1600,
+          "height": 862
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/e704/a4fcdc3f8db2c6de4cf90f45ee3f23390290c39067dcd2aaf7c153e05d7d/70160.jpg",
+          "hash": "ede718a0f9b2",
+          "local": "/mods/64D81B5099CCA662/01-ede718a0f9b2.webp",
+          "thumb": "/mods/64D81B5099CCA662/01-ede718a0f9b2-640.webp",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/7c98/608c9e0349e7262774eaeb5411f76c9ac9e2a8932756a5ec73fffc725b04/12033.jpg",
+          "hash": "dfe421e3d472",
+          "local": "/mods/64D81B5099CCA662/02-dfe421e3d472.webp",
+          "thumb": "/mods/64D81B5099CCA662/02-dfe421e3d472-640.webp",
+          "width": 388,
+          "height": 218
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/2fca/e1463788e08a4f3d67e884eb9a6d8c182c4485d3ea22b41151dbc39d1435/23858.jpg",
+          "hash": "847dab5471ff",
+          "local": "/mods/64D81B5099CCA662/03-847dab5471ff.webp",
+          "thumb": "/mods/64D81B5099CCA662/03-847dab5471ff-640.webp",
+          "width": 576,
+          "height": 324
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/b8ca/60e91041c3b6ec7cff31ec1a59f4a1ddc149a1a6463feede790f50befca8/8120.jpg",
+          "hash": "4126d5198430",
+          "local": "/mods/64D81B5099CCA662/04-4126d5198430.webp",
+          "thumb": "/mods/64D81B5099CCA662/04-4126d5198430-640.webp",
+          "width": 288,
+          "height": 162
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/b02c/71b2c9a42a339cb939b98aedb6799be7bc28183df5ebc7a38148b54e8ff0/135148.jpg",
+          "hash": "ef4bf77b8ccf",
+          "local": "/mods/64D81B5099CCA662/05-ef4bf77b8ccf.webp",
+          "thumb": "/mods/64D81B5099CCA662/05-ef4bf77b8ccf-640.webp",
+          "width": 1600,
+          "height": 864
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/486d/8980e5dc91b1010a352b0a994bf9c1dcac7ba27f3995c085e05627b34593/92274.jpg",
+          "hash": "d6883488c0a1",
+          "local": "/mods/64D81B5099CCA662/06-d6883488c0a1.webp",
+          "thumb": "/mods/64D81B5099CCA662/06-d6883488c0a1-640.webp",
+          "width": 1480,
+          "height": 832
+        },
+        {
+          "source": "https://ar-gcp-cdn.bistudio.com/image/e29f/a917d28fc54609cb729e0b99d7fefd233b3ffc9c43ae805f973161159ce1/34232.jpg",
+          "hash": "7112ec8f0a46",
+          "local": "/mods/64D81B5099CCA662/07-7112ec8f0a46.webp",
+          "thumb": "/mods/64D81B5099CCA662/07-7112ec8f0a46-640.webp",
+          "width": 776,
+          "height": 436
+        }
+      ],
+      "detailSynced": true
+    },
+    {
       "id": "648911F6D87D80A7",
       "name": "M21 with KAC Rail",
       "slug": "648911F6D87D80A7-M21withKACRail",
@@ -896,7 +896,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "4.57 MB",
       "sizeBytes": 4791992,
-      "downloads": 148052,
+      "downloads": 148058,
       "created": "2025-02-04",
       "updated": "2026-07-20",
       "license": {
@@ -1033,7 +1033,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "69.18 MB",
       "sizeBytes": 72540488,
-      "downloads": 142084,
+      "downloads": 142107,
       "created": "2025-04-20",
       "updated": "2026-07-26",
       "license": {
@@ -1173,7 +1173,7 @@
       "gameVersion": "1.4.0.45",
       "sizeLabel": "8.58 MB",
       "sizeBytes": 8996782,
-      "downloads": 130057,
+      "downloads": 130064,
       "created": "2025-06-21",
       "updated": "2025-06-21",
       "license": {
@@ -1217,7 +1217,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "43.95 MB",
       "sizeBytes": 46084915,
-      "downloads": 59669,
+      "downloads": 59690,
       "created": "2026-05-20",
       "updated": "2026-08-14",
       "license": {
@@ -1357,7 +1357,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "100.11 MB",
       "sizeBytes": 104972943,
-      "downloads": 42777,
+      "downloads": 42780,
       "created": "2025-11-01",
       "updated": "2026-08-14",
       "license": {
@@ -1500,7 +1500,7 @@
       "gameVersion": "1.7.0.41",
       "sizeLabel": "2.85 KB",
       "sizeBytes": 2918,
-      "downloads": 39773,
+      "downloads": 39784,
       "created": "2026-06-03",
       "updated": "2026-06-03",
       "license": {
@@ -1574,7 +1574,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "11.68 MB",
       "sizeBytes": 12247368,
-      "downloads": 27650,
+      "downloads": 27747,
       "created": "2026-07-06",
       "updated": "2026-08-14",
       "license": {
@@ -1695,7 +1695,7 @@
       "gameVersion": "1.6.0.119",
       "sizeLabel": "746.18 KB",
       "sizeBytes": 764088,
-      "downloads": 19200,
+      "downloads": 19212,
       "created": "2026-05-09",
       "updated": "2026-05-22",
       "license": {
@@ -1771,7 +1771,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "7.41 KB",
       "sizeBytes": 7588,
-      "downloads": 11930,
+      "downloads": 11933,
       "created": "2026-07-10",
       "updated": "2026-07-26",
       "license": {
@@ -1862,7 +1862,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "89.06 MB",
       "sizeBytes": 93386179,
-      "downloads": 3891,
+      "downloads": 3911,
       "created": "2026-08-27",
       "updated": "2026-08-28",
       "license": {
@@ -2006,7 +2006,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "119.86 MB",
       "sizeBytes": 125682319,
-      "downloads": 3115,
+      "downloads": 3131,
       "created": "2026-07-29",
       "updated": "2026-08-28",
       "license": {
@@ -2087,7 +2087,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "42.69 MB",
       "sizeBytes": 44763709,
-      "downloads": 2625,
+      "downloads": 2641,
       "created": "2026-07-31",
       "updated": "2026-08-16",
       "license": {
@@ -2231,7 +2231,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "12.01 MB",
       "sizeBytes": 12593398,
-      "downloads": 2131,
+      "downloads": 2145,
       "created": "2026-07-27",
       "updated": "2026-08-14",
       "license": {
@@ -2380,7 +2380,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "15.55 MB",
       "sizeBytes": 16305357,
-      "downloads": 1363,
+      "downloads": 1379,
       "created": "2026-07-27",
       "updated": "2026-08-14",
       "license": {
@@ -2568,7 +2568,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "445.88 KB",
       "sizeBytes": 456581,
-      "downloads": 1243,
+      "downloads": 1244,
       "created": "2026-06-27",
       "updated": "2026-08-11",
       "license": {
@@ -3435,7 +3435,7 @@
       "gameVersion": "1.6.0.87",
       "sizeLabel": "256.81 MB",
       "sizeBytes": 269284803,
-      "downloads": 42,
+      "downloads": 43,
       "created": "2025-06-18",
       "updated": "2025-12-09",
       "license": {
@@ -3506,7 +3506,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "217.30 KB",
       "sizeBytes": 222515,
-      "downloads": 17,
+      "downloads": 18,
       "created": "2026-08-20",
       "updated": "2026-08-20",
       "license": {
