@@ -2,7 +2,7 @@
   "$schema": "https://bravofiveniner.com/schema/mods.v1.json",
   "author": "BravoFiveNine",
   "authorWorkshopSearch": "https://reforger.armaplatform.com/workshop?search=BravoFiveNine",
-  "generatedAt": "2026-12-21T17:21:35.225Z",
+  "generatedAt": "2026-12-22T15:22:50.373Z",
   "generatedBy": "scripts/sync-workshop.mjs",
   "imagesRehosted": true,
   "categories": [
@@ -52,7 +52,7 @@
       "audio": 2,
       "gameplay": 2
     },
-    "totalDownloads": 2213754
+    "totalDownloads": 2214808
   },
   "mods": [
     {
@@ -69,7 +69,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "1.30 MB",
       "sizeBytes": 1363149,
-      "downloads": 297994,
+      "downloads": 298015,
       "created": "2025-04-20",
       "updated": "2026-07-30",
       "license": {
@@ -260,7 +260,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "133.28 MB",
       "sizeBytes": 139754209,
-      "downloads": 195424,
+      "downloads": 195462,
       "created": "2025-06-07",
       "updated": "2026-08-12",
       "license": {
@@ -406,7 +406,7 @@
       "gameVersion": "1.9.0.37",
       "sizeLabel": "34.08 MB",
       "sizeBytes": 35735470,
-      "downloads": 186174,
+      "downloads": 186623,
       "created": "2025-05-07",
       "updated": "2026-11-15",
       "license": {
@@ -578,7 +578,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "7.91 MB",
       "sizeBytes": 8294236,
-      "downloads": 178031,
+      "downloads": 178429,
       "created": "2025-11-16",
       "updated": "2026-08-28",
       "license": {
@@ -641,7 +641,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "81.53 MB",
       "sizeBytes": 85490401,
-      "downloads": 158094,
+      "downloads": 158192,
       "created": "2025-01-18",
       "updated": "2026-08-23",
       "license": {
@@ -784,7 +784,7 @@
       "gameVersion": "1.6.0.95",
       "sizeLabel": "123.83 MB",
       "sizeBytes": 129845166,
-      "downloads": 157982,
+      "downloads": 157985,
       "created": "2025-03-17",
       "updated": "2025-12-20",
       "license": {
@@ -896,7 +896,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "4.57 MB",
       "sizeBytes": 4791992,
-      "downloads": 148058,
+      "downloads": 148061,
       "created": "2025-02-04",
       "updated": "2026-07-20",
       "license": {
@@ -1033,7 +1033,7 @@
       "gameVersion": "1.7.0.54",
       "sizeLabel": "69.18 MB",
       "sizeBytes": 72540488,
-      "downloads": 142107,
+      "downloads": 142126,
       "created": "2025-04-20",
       "updated": "2026-07-26",
       "license": {
@@ -1217,7 +1217,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "43.95 MB",
       "sizeBytes": 46084915,
-      "downloads": 59690,
+      "downloads": 59698,
       "created": "2026-05-20",
       "updated": "2026-08-14",
       "license": {
@@ -1695,7 +1695,7 @@
       "gameVersion": "1.6.0.119",
       "sizeLabel": "746.18 KB",
       "sizeBytes": 764088,
-      "downloads": 19212,
+      "downloads": 19218,
       "created": "2026-05-09",
       "updated": "2026-05-22",
       "license": {
@@ -2231,7 +2231,7 @@
       "gameVersion": "1.8.0.10",
       "sizeLabel": "12.01 MB",
       "sizeBytes": 12593398,
-      "downloads": 2145,
+      "downloads": 2153,
       "created": "2026-07-27",
       "updated": "2026-08-14",
       "license": {
@@ -2734,7 +2734,7 @@
       "gameVersion": "1.6.0.95",
       "sizeLabel": "17.18 MB",
       "sizeBytes": 18014536,
-      "downloads": 1191,
+      "downloads": 1194,
       "created": "2025-12-09",
       "updated": "2025-12-12",
       "license": {
